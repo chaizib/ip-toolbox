@@ -1,6 +1,8 @@
 # IP 工具箱
 
-纯前端静态页，零构建、零依赖。Fork 本仓库，在浏览器里接入 Cloudflare Pages 或腾讯 EdgeOne Pages 即可；之后推 `main` 自动更新。
+纯前端静态页，零构建、零依赖。Fork 本仓库，在浏览器里接入 Cloudflare Pages 或腾讯 EdgeOne Pages 即可
+
+成品展示: https://ip.chaizi.cc
 
 ## Cloudflare Pages
 
